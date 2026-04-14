@@ -121,7 +121,7 @@ Do not use backticks for product names, UI labels, or general English words.
 
 ## Images
 
-### Preferred Format (Frame Component)
+Use a `<Frame>` component wrapping `![]()` markdown syntax by default. Always include a descriptive `alt` attribute in **title case**.
 
 ```mdx
 <Frame>
@@ -129,9 +129,7 @@ Do not use backticks for product names, UI labels, or general English words.
 </Frame>
 ```
 
-- Use a `<Frame>` component wrapping `![]()` markdown syntax by default.
-- Always include a descriptive `alt` attribute in **title case**.
-- Only add a `caption` when the image's meaning is not clear from context—captions are visible to all readers, while alt text only displays if the image fails to load. Use **title case** for captions.
+Add a `caption` only when the image's meaning isn't clear from context. Captions are visible to all readers; alt text only displays if the image fails to load. Use **title case** for captions too.
 
 ```mdx
 <Frame caption="LLM Node Configuration Interface">
@@ -268,8 +266,9 @@ Use for showing multiple code variants of the same operation:
 
 ## Punctuation
 
-- **Em dashes**: No spaces around em dashes — write `word—word`, not `word — word`.
-- **En dashes**: No spaces around en dashes in ranges — write `2–4`, not `2 – 4`.
+- **Em dashes**: No spaces around em dashes. Write `word—word`, not `word — word`.
+- **En dashes**: No spaces around en dashes in ranges. Write `2–4`, not `2 – 4`.
+- **Avoid overusing em dashes.** Em dashes work well for an emphatic aside, but lose impact when stacked. Use at most one per paragraph; reach for a comma, colon, or new sentence before a second. If you find yourself wanting two dashes in one sentence, rewrite.
 
 ---
 
@@ -288,3 +287,4 @@ Before submitting, verify:
 - [ ] Images have `alt` attributes
 - [ ] No double blank lines
 - [ ] Em dashes and en dashes have no surrounding spaces
+- [ ] No more than one em dash per paragraph
